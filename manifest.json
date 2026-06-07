@@ -1,0 +1,20 @@
+{
+  "name": "鱼鱼的专属拼豆软件",
+  "short_name": "鱼鱼的拼豆",
+  "description": "把图片转成拼豆图纸,带 MARD 色号标注,分批次引导",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fbfbfd",
+  "theme_color": "#fbfbfd",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
